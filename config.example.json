@@ -1,0 +1,12 @@
+{
+  "country": "US",
+  "device_id": "",
+  "poll_seconds": 60,
+
+  "email_method": "gmail_api",
+  "gmail_client_secret_file": "client_secret.json",
+  "email_to": ["you@example.com"],
+
+  "email_subject": "Laundry: the wash cycle has finished",
+  "email_body": "The wash cycle has finished.\n\nDon't forget to unload the laundry machine and put the clothes in the dryer to dry."
+}

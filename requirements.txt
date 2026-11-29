@@ -1,0 +1,2 @@
+keyring>=25
+google-auth-oauthlib>=1.2

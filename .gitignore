@@ -1,0 +1,14 @@
+# Personal settings and secrets - never commit these
+config.json
+client_secret*.json
+
+# Runtime files
+notifier_state.json
+notifier_state.tmp
+notifier.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
